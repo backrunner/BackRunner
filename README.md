@@ -45,6 +45,10 @@
 <details>
 <summary>加密联系</summary>
 
-[OpenPGP 公钥 E06B8067F7F8FD31](https://keyserver.ubuntu.com/pks/lookup?search=E06B8067F7F8FD31&fingerprint=on&op=index)
+[OpenPGP 公钥 E28C49FC1E5F08DE · RSA-4096](./pgp/new-public-key.asc)
+
+指纹：`523423516EC1DB4BBE24D495E28C49FC1E5F08DE`
+
+[密钥轮换声明与双向签名](./pgp/README.md) · 旧主密钥于 2026-12-10 23:59（UTC+8）到期。
 
 </details>

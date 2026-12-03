@@ -45,6 +45,10 @@ If you're working on similar tools, AI agents, or web projects, feel free to rea
 <details>
 <summary>Encrypted contact</summary>
 
-[OpenPGP key E06B8067F7F8FD31](https://keyserver.ubuntu.com/pks/lookup?search=E06B8067F7F8FD31&fingerprint=on&op=index)
+[OpenPGP key E28C49FC1E5F08DE · RSA-4096](./pgp/new-public-key.asc)
+
+Fingerprint: `523423516EC1DB4BBE24D495E28C49FC1E5F08DE`
+
+[Key rotation and mutually signed claims](./pgp/README.md) · The old primary key expires on 2026-12-10 at 23:59 (UTC+8).
 
 </details>

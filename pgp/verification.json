@@ -1,0 +1,36 @@
+{
+  "old_primary_fingerprint": "603C66EF997A579DE2E3014CE06B8067F7F8FD31",
+  "old_signing_fingerprint": "6CE4B89025EF65A38EE6A28A586FB032492AEE7C",
+  "new_primary_fingerprint": "523423516EC1DB4BBE24D495E28C49FC1E5F08DE",
+  "algorithm": "RSA4096",
+  "verification": "gpgv with isolated home and exported public certificates only",
+  "claims": [
+    {
+      "file": "old-signs-new.asc",
+      "signing_fingerprint": "6CE4B89025EF65A38EE6A28A586FB032492AEE7C",
+      "primary_fingerprint": "603C66EF997A579DE2E3014CE06B8067F7F8FD31",
+      "claimed_fingerprint": "523423516EC1DB4BBE24D495E28C49FC1E5F08DE",
+      "valid_signature": true,
+      "exact_plaintext_match": true,
+      "digest": "SHA512",
+      "tampered_plaintext_rejected": true,
+      "sha256": "a80ba20106b3f11495a272fc66e276a78390e814b135c8fbdfce0f067f5e746c"
+    },
+    {
+      "file": "new-signs-old.asc",
+      "signing_fingerprint": "523423516EC1DB4BBE24D495E28C49FC1E5F08DE",
+      "primary_fingerprint": "523423516EC1DB4BBE24D495E28C49FC1E5F08DE",
+      "claimed_fingerprint": "603C66EF997A579DE2E3014CE06B8067F7F8FD31",
+      "valid_signature": true,
+      "exact_plaintext_match": true,
+      "digest": "SHA512",
+      "tampered_plaintext_rejected": true,
+      "sha256": "21f8f28c5792180e98100334e7a391715774e81017cb0ea1b71c2dae5637c2d3"
+    }
+  ],
+  "both_card_encryption_decryption_roundtrips_passed": true,
+  "combined_signed_blocks_exact_match": true,
+  "old_key_revoked_by_this_rotation": false,
+  "old_primary_expiration_utc": "2026-12-10T15:59:00Z",
+  "old_primary_expiration_local": "2026-12-10T23:59:00+08:00"
+}
