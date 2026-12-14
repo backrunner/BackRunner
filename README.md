@@ -1,54 +1,59 @@
-<p align="right">简体中文 · <a href="./README.en.md">English</a></p>
+<p align="right">English · <a href="./README.zh-CN.md">简体中文</a> · <a href="./README.ja.md">日本語</a></p>
 
 <p align="center">
-  <img src="./assets/lofi/welcome.webp" width="100%" alt="青蓝色头发的 BackRunner，在阳光与绿植围绕的窗边做东西。" />
+  <img src="./assets/lofi/welcome.webp" width="100%" alt="BackRunner, with cyan-blue hair, working by a sunny window with plants." />
 </p>
 
-# 你好，我是 BackRunner 👋
+# Hi, I'm BackRunner 👋
 
-平时主要做一些自己也用得上的工具和开源项目，比较在意界面和交互细节。
+I build tools and open-source projects I use myself. I care about how an interface looks and how it feels to use.
 
-下面放着我最近在做的东西，感兴趣的话可以点进去看看，也欢迎随时来聊。
+[Find me on the Fediverse](https://pwp.space/@backrunner) · [Email me](mailto:dev@backrunner.top)
 
-[在联邦宇宙找到我](https://pwp.space/@backrunner) · [发封邮件](mailto:dev@backrunner.top)
+## Projects
 
-## 正在做的项目
-
-下面是我目前在维护和开发的一些项目，点击名字可以直接跳转到对应仓库。
+Each cartridge is one of my projects. Open the tray image for a closer look, or pick a project below to visit its repository.
 
 <p align="center">
-  <img src="./assets/lofi/project-cassette-box.webp" width="100%" alt="青蓝色立体收纳盒中并排放着九个项目的磁带盒，按下方列表顺序排列。" />
+  <a href="./assets/lofi/project-cartridge-tray.webp">
+    <img src="./assets/lofi/project-cartridge-tray.webp" width="100%" alt="Isometric view of 14 game cartridges slotted into a blue plastic tray, each labeled with a project name and icon." />
+  </a>
 </p>
 
-- **[QuaEngine](https://github.com/QuaDevTeam/QuaEngine)** · 视觉小说引擎，支持用 QuaScript 写剧本、TypeScript 写逻辑，配有 Electron 创作工作台。
-- **[mixless](https://github.com/backrunner/mixless)** · 本地 DJ 混音工具，支持双唱盘、自动混音和本地 AI 音频分析。
-- **[AIPass](https://github.com/backrunner/aipass)** · 本地加密的 AI 凭证管理工具，把 API Key 和支持的订阅账号统一存起来，供桌面端、CLI 和浏览器工作流共用。
-- **[SkillsCat](https://github.com/SkillsCat/skillscat)** · 用来发现、发布和安装 AI Agent 技能的开放平台与 CLI 工具。
-- **[Serlink](https://github.com/backrunner/Serlink)** · 管理 SSH 会话、SFTP 传输和服务器连接的工作台；iPhone/iPad 版已上架 [美国 App Store](https://apps.apple.com/us/app/serlink-ssh-sftp-terminal/id6780579821)。
-- **[Removent](https://github.com/backrunner/removent)** · 通过局域网或自建中继连接远程桌面，支持用 iPhone 和 iPad 控制 Mac。
-- **[Sift](https://github.com/backrunner/sift)** · iPhone 本地短信分类与过滤工具，已上架 [美国 App Store](https://apps.apple.com/us/app/sift-spam-text-filter/id6788805739)。
-- **[svedocs](https://github.com/backrunner/svedocs)** · 基于 SvelteKit 的文档框架，支持边缘部署，内置内容管理、导航、搜索和 Ask AI（开发中）。
-- **[GlidePod](https://github.com/backrunner/glidepod)** · 在 Apple Silicon Mac 上用独立窗口运行 Android 应用（实验性预览，需自行准备运行环境）。
+- **[QuaEngine](https://github.com/QuaDevTeam/QuaEngine)** · A visual novel engine combining QuaScript for stories, TypeScript for logic, and an Electron authoring workspace.
+- **[mixless](https://github.com/backrunner/mixless)** · A local DJ mixing app with dual decks, AutoMix, and on-device AI audio analysis.
+- **[AIPass](https://github.com/backrunner/aipass)** · A local encrypted vault for AI API keys and supported subscriptions, shared across desktop, CLI, and browser workflows.
+- **[SkillsCat](https://github.com/SkillsCat/skillscat)** · An open registry and CLI for discovering, publishing, and installing AI agent skills.
+- **[Serlink](https://github.com/backrunner/Serlink)** · A workspace for managing SSH sessions, SFTP transfers, and server connections, available on the [US App Store](https://apps.apple.com/us/app/serlink-ssh-sftp-terminal/id6780579821) for iPhone and iPad.
+- **[Removent](https://github.com/backrunner/removent)** · Remote desktop over LAN or a self-hosted relay, with iPhone and iPad support for controlling your Mac.
+- **[Sift](https://github.com/backrunner/sift)** · On-device SMS classification and filtering for iPhone, available on the [US App Store](https://apps.apple.com/us/app/sift-spam-text-filter/id6788805739).
+- **[svedocs](https://github.com/backrunner/svedocs)** · A SvelteKit docs framework for edge deployment, with built-in content management, navigation, search, and Ask AI (in development).
+- **[GlidePod](https://github.com/backrunner/glidepod)** · Run Android apps in standalone windows on Apple Silicon Macs (experimental preview, requires a separate runtime).
+- **[Oxitone](https://github.com/backrunner/oxitone)** · Write music in TypeScript and use a Rust audio engine to play it back, render WAV files, or export MIDI.
+- **[Patter](https://github.com/backrunner/patter)** · Live bilingual captions, screen translation, and webpage translation on Apple Silicon Macs. Processing runs on your Mac by default.
+- **[Blua](https://github.com/backrunner/blua)** · A self-hosted commenting system with an embeddable widget and a shared moderation dashboard for multiple sites.
+- **[AlphaPing](https://github.com/backrunner/alphaping)** · Monitor servers with a lightweight Rust agent and publish a public status page on Cloudflare.
+- **[MemStation](https://github.com/backrunner/memstation)** · A self-hosted AI gateway with long-term memory and a dashboard for reviewing and correcting what it remembers across conversations.
 
-## 平时做东西
+## How I work
 
-主要关注界面设计、AI 工具和独立网站。做工具时习惯先把流程理顺，尽量让界面直接、好上手。
+I spend most of my time on interface design, AI tools, and indie web projects. I try to keep workflows straightforward and interfaces easy to pick up.
 
-常用的技术栈有 TypeScript、Svelte、Next.js、Vue、Cloudflare、Swift 和 Flutter，按项目需要挑选。
+My go-to stack includes TypeScript, Svelte, Next.js, Vue, Cloudflare, Swift, and Flutter, depending on what the project calls for.
 
-## 来聊聊
+## Say hello
 
-如果你也在折腾类似的工具、AI Agent 或前端项目，欢迎随时找我聊聊。对上面的项目有任何想法或建议，也欢迎直接在对应仓库提 Issue。
+If you're working on similar tools, AI agents, or web projects, feel free to reach out. For bugs or ideas on any of the projects above, you can also open an issue in the corresponding repo.
 
 [dev@backrunner.top](mailto:dev@backrunner.top) · [@backrunner@pwp.space](https://pwp.space/@backrunner)
 
 <details>
-<summary>加密联系</summary>
+<summary>Encrypted contact</summary>
 
-[OpenPGP 公钥 E28C49FC1E5F08DE · RSA-4096](./pgp/new-public-key.asc)
+[OpenPGP key E28C49FC1E5F08DE · RSA-4096](./pgp/new-public-key.asc)
 
-指纹：`523423516EC1DB4BBE24D495E28C49FC1E5F08DE`
+Fingerprint: `523423516EC1DB4BBE24D495E28C49FC1E5F08DE`
 
-[密钥轮换声明与双向签名](./pgp/README.md) · 旧主密钥于 2026-12-10 23:59（UTC+8）到期。
+[Key rotation and mutually signed claims](./pgp/README.md) · The old primary key expired on 2026-12-10 at 23:59 (UTC+8).
 
 </details>
