@@ -12,11 +12,12 @@
 
 ## 正在做的项目
 
-每张卡带都对应一个我在做的项目。点击图片可以放大查看，点击下方的项目名就能打开仓库。
-
 <p align="center">
   <a href="./assets/lofi/project-cartridge-tray.webp">
-    <img src="./assets/lofi/project-cartridge-tray.webp" width="100%" alt="从斜上方看，蓝色塑料托盘的卡槽里插着 14 张游戏卡带，每张都印有项目名称和图标。" />
+    <picture>
+      <source media="(max-width: 575px)" srcset="./assets/lofi/project-cartridge-tray-mobile.webp" />
+      <img src="./assets/lofi/project-cartridge-tray.webp" width="100%" alt="蓝色收纳板上插着 14 张黑色游戏卡带，每张卡带的封面都画着一个项目的图标。" />
+    </picture>
   </a>
 </p>
 

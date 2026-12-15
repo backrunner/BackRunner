@@ -12,11 +12,12 @@
 
 ## 取り組んでいるプロジェクト
 
-プロジェクトごとにゲームカートリッジを1本ずつ並べました。画像をクリックすると拡大でき、下のプロジェクト名からは各リポジトリに移動できます。
-
 <p align="center">
   <a href="./assets/lofi/project-cartridge-tray.webp">
-    <img src="./assets/lofi/project-cartridge-tray.webp" width="100%" alt="青いプラスチック製トレイに差し込まれた14本のゲームカートリッジを斜め上から見た図。それぞれにプロジェクト名とアイコンが入っています。" />
+    <picture>
+      <source media="(max-width: 575px)" srcset="./assets/lofi/project-cartridge-tray-mobile.webp" />
+      <img src="./assets/lofi/project-cartridge-tray.webp" width="100%" alt="青い収納プレートに収まった14枚の黒いゲームカード。それぞれのラベルにプロジェクトのアイコンが描かれています。" />
+    </picture>
   </a>
 </p>
 

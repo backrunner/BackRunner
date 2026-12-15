@@ -12,11 +12,12 @@ I build tools and open-source projects I use myself. I care about how an interfa
 
 ## Projects
 
-Each cartridge is one of my projects. Open the tray image for a closer look, or pick a project below to visit its repository.
-
 <p align="center">
   <a href="./assets/lofi/project-cartridge-tray.webp">
-    <img src="./assets/lofi/project-cartridge-tray.webp" width="100%" alt="Isometric view of 14 game cartridges slotted into a blue plastic tray, each labeled with a project name and icon." />
+    <picture>
+      <source media="(max-width: 575px)" srcset="./assets/lofi/project-cartridge-tray-mobile.webp" />
+      <img src="./assets/lofi/project-cartridge-tray.webp" width="100%" alt="14 black game cartridges clipped into a blue storage board, each illustrated with a project icon." />
+    </picture>
   </a>
 </p>
 
