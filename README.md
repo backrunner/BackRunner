@@ -12,31 +12,55 @@ I build tools and open-source projects I use myself. I care about how an interfa
 
 ## Projects
 
-### AI & Agents
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/QuaDevTeam/QuaEngine"><img src="./assets/project-icons/quaengine.png" width="36" height="36" alt="QuaEngine" /></a><br />
+      <strong><a href="https://github.com/QuaDevTeam/QuaEngine">QuaEngine</a></strong><br />
+      Visual novel engine combining QuaScript for stories, TypeScript for logic, and an Electron authoring workspace.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/backrunner/mixless"><img src="./assets/project-icons/mixless.png" width="36" height="36" alt="mixless" /></a><br />
+      <strong><a href="https://github.com/backrunner/mixless">mixless</a></strong><br />
+      Local DJ mixing app with dual decks, AutoMix, and on-device AI audio analysis.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/backrunner/aipass"><img src="./assets/project-icons/aipass.png" width="36" height="36" alt="AIPass" /></a><br />
+      <strong><a href="https://github.com/backrunner/aipass">AIPass</a></strong><br />
+      Local encrypted vault for AI API keys and supported subscriptions, shared across desktop, CLI, and browser workflows.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SkillsCat/skillscat"><img src="./assets/project-icons/skillscat.png" width="36" height="36" alt="SkillsCat" /></a><br />
+      <strong><a href="https://github.com/SkillsCat/skillscat">SkillsCat</a></strong><br />
+      Open registry and CLI for discovering, publishing, and installing AI agent skills.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/backrunner/Serlink"><img src="./assets/project-icons/serlink.png" width="36" height="36" alt="Serlink" /></a><br />
+      <strong><a href="https://github.com/backrunner/Serlink">Serlink</a></strong> <a href="https://apps.apple.com/us/app/serlink-ssh-sftp-terminal/id6780579821"><code>App Store</code></a><br />
+      Workspace for managing SSH sessions, SFTP transfers, and server connections, with iPhone and iPad apps.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/backrunner/removent"><img src="./assets/project-icons/removent.png" width="36" height="36" alt="Removent" /></a><br />
+      <strong><a href="https://github.com/backrunner/removent">Removent</a></strong><br />
+      Remote desktop over LAN or a self-hosted relay, with iPhone and iPad support for controlling your Mac.
+    </td>
+  </tr>
+</table>
 
-- **[AIPass](https://github.com/backrunner/aipass)** — Local encrypted vault for AI API keys and supported subscriptions, shared across desktop, CLI, and browser workflows.
-- **[SkillsCat](https://github.com/SkillsCat/skillscat)** — Open registry and CLI for discovering, publishing, and installing AI agent skills.
-- **[MemStation](https://github.com/backrunner/memstation)** — Self-hosted AI gateway with long-term memory and a dashboard for reviewing and correcting what it remembers across conversations.
+### More projects
 
-### Desktop & Mobile
-
-- **[Serlink](https://github.com/backrunner/Serlink)** [`US App Store`](https://apps.apple.com/us/app/serlink-ssh-sftp-terminal/id6780579821) — Workspace for managing SSH sessions, SFTP transfers, and server connections, with iPhone and iPad apps.
-- **[Removent](https://github.com/backrunner/removent)** — Remote desktop over LAN or a self-hosted relay, with iPhone and iPad support for controlling your Mac.
-- **[Sift](https://github.com/backrunner/sift)** [`US App Store`](https://apps.apple.com/us/app/sift-spam-text-filter/id6788805739) — On-device SMS classification and filtering for iPhone.
+- **[Sift](https://github.com/backrunner/sift)** [`App Store`](https://apps.apple.com/us/app/sift-spam-text-filter/id6788805739) — On-device SMS classification and filtering for iPhone.
+- **[svedocs](https://github.com/backrunner/svedocs)** — Edge-ready SvelteKit docs framework with built-in content management, navigation, search, and Ask AI.
 - **[Patter](https://github.com/backrunner/patter)** — Live bilingual captions, screen translation, and webpage translation on Apple Silicon Macs, processed on-device by default.
-- **[GlidePod](https://github.com/backrunner/glidepod)** `Preview` — Run Android apps in standalone windows on Apple Silicon Macs (experimental, requires a separate runtime).
-
-### Creative & Audio
-
-- **[QuaEngine](https://github.com/QuaDevTeam/QuaEngine)** — Visual novel engine combining QuaScript for stories, TypeScript for logic, and an Electron authoring workspace.
-- **[mixless](https://github.com/backrunner/mixless)** — Local DJ mixing app with dual decks, AutoMix, and on-device AI audio analysis.
 - **[Oxitone](https://github.com/backrunner/oxitone)** — Write music in TypeScript and use a Rust audio engine for live playback, WAV rendering, or MIDI export.
-
-### Web & Self-Hosted
-
-- **[svedocs](https://github.com/backrunner/svedocs)** `WIP` — Edge-ready SvelteKit docs framework with built-in content management, navigation, search, and Ask AI.
 - **[Blua](https://github.com/backrunner/blua)** — Self-hosted commenting system with an embeddable widget and a shared moderation dashboard for multiple sites.
 - **[AlphaPing](https://github.com/backrunner/alphaping)** — Lightweight Rust agent for server monitoring, paired with a public status page on Cloudflare.
+- **[MemStation](https://github.com/backrunner/memstation)** — Self-hosted AI gateway with long-term memory and a dashboard for reviewing and correcting what it remembers across conversations.
+- **[GlidePod](https://github.com/backrunner/glidepod)** `Preview` — Run Android apps in standalone windows on Apple Silicon Macs (experimental, requires a separate runtime).
 
 ## How I work
 

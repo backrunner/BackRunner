@@ -12,31 +12,55 @@
 
 ## 取り組んでいるプロジェクト
 
-### AI・エージェント
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/QuaDevTeam/QuaEngine"><img src="./assets/project-icons/quaengine.png" width="36" height="36" alt="QuaEngine" /></a><br />
+      <strong><a href="https://github.com/QuaDevTeam/QuaEngine">QuaEngine</a></strong><br />
+      QuaScript でシナリオを、TypeScript でロジックを書けるビジュアルノベルエンジン。Electron 製の制作環境も備えています。
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/backrunner/mixless"><img src="./assets/project-icons/mixless.png" width="36" height="36" alt="mixless" /></a><br />
+      <strong><a href="https://github.com/backrunner/mixless">mixless</a></strong><br />
+      2 つのデッキと AutoMix を備えた DJ アプリ。AI による楽曲解析も端末上で行えます。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/backrunner/aipass"><img src="./assets/project-icons/aipass.png" width="36" height="36" alt="AIPass" /></a><br />
+      <strong><a href="https://github.com/backrunner/aipass">AIPass</a></strong><br />
+      AI サービスの API キーや対応するサブスクリプションの認証情報をローカルで暗号化して保管し、デスクトップアプリ、CLI、ブラウザで共有できるツールです。
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SkillsCat/skillscat"><img src="./assets/project-icons/skillscat.png" width="36" height="36" alt="SkillsCat" /></a><br />
+      <strong><a href="https://github.com/SkillsCat/skillscat">SkillsCat</a></strong><br />
+      AI エージェント向けのスキルを検索、公開、インストールできるオープンなレジストリと CLI です。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/backrunner/Serlink"><img src="./assets/project-icons/serlink.png" width="36" height="36" alt="Serlink" /></a><br />
+      <strong><a href="https://github.com/backrunner/Serlink">Serlink</a></strong> <a href="https://apps.apple.com/us/app/serlink-ssh-sftp-terminal/id6780579821"><code>App Store</code></a><br />
+      SSH セッション、SFTP 転送、サーバー接続をまとめて管理できるワークスペース。iPhone・iPad 版も配信中です。
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/backrunner/removent"><img src="./assets/project-icons/removent.png" width="36" height="36" alt="Removent" /></a><br />
+      <strong><a href="https://github.com/backrunner/removent">Removent</a></strong><br />
+      LAN や自前の中継サーバーを介して接続するリモートデスクトップアプリ。iPhone や iPad から Mac を操作できます。
+    </td>
+  </tr>
+</table>
 
-- **[AIPass](https://github.com/backrunner/aipass)** — AI サービスの API キーや対応するサブスクリプションの認証情報をローカルで暗号化して保管し、デスクトップアプリ、CLI、ブラウザで共有できるツールです。
-- **[SkillsCat](https://github.com/SkillsCat/skillscat)** — AI エージェント向けのスキルを検索、公開、インストールできるオープンなレジストリと CLI です。
-- **[MemStation](https://github.com/backrunner/memstation)** — 長期記憶を備えたセルフホスト型の AI ゲートウェイ。会話をまたいで保持される記憶を管理画面で確認・修正できます。
+### その他のプロジェクト
 
-### デスクトップ・モバイル
-
-- **[Serlink](https://github.com/backrunner/Serlink)** [`米国 App Store`](https://apps.apple.com/us/app/serlink-ssh-sftp-terminal/id6780579821) — SSH セッション、SFTP 転送、サーバー接続をまとめて管理できるワークスペース。iPhone・iPad 版も配信中です。
-- **[Removent](https://github.com/backrunner/removent)** — LAN や自前の中継サーバーを介して接続するリモートデスクトップアプリ。iPhone や iPad から Mac を操作できます。
-- **[Sift](https://github.com/backrunner/sift)** [`米国 App Store`](https://apps.apple.com/us/app/sift-spam-text-filter/id6788805739) — iPhone 上で SMS を分類し、迷惑メッセージをフィルタリングするアプリです。
+- **[Sift](https://github.com/backrunner/sift)** [`App Store`](https://apps.apple.com/us/app/sift-spam-text-filter/id6788805739) — iPhone 上で SMS を分類し、迷惑メッセージをフィルタリングするアプリです。
+- **[svedocs](https://github.com/backrunner/svedocs)** — エッジ環境にデプロイできる SvelteKit ベースのドキュメントフレームワーク。コンテンツ管理、ナビゲーション、検索、Ask AI を備えています。
 - **[Patter](https://github.com/backrunner/patter)** — Apple シリコン搭載の Mac で、リアルタイムの2言語字幕や画面・Web ページの翻訳を利用できます。標準設定ではすべて Mac 上で処理します。
-- **[GlidePod](https://github.com/backrunner/glidepod)** `実験的プレビュー` — Apple シリコン搭載の Mac で Android アプリを個別のウィンドウで実行できます（ランタイムは別途必要）。
-
-### クリエイティブ・オーディオ
-
-- **[QuaEngine](https://github.com/QuaDevTeam/QuaEngine)** — QuaScript でシナリオを、TypeScript でロジックを書けるビジュアルノベルエンジン。Electron 製の制作環境も備えています。
-- **[mixless](https://github.com/backrunner/mixless)** — 2 つのデッキと AutoMix を備えた DJ アプリ。AI による楽曲解析も端末上で行えます。
 - **[Oxitone](https://github.com/backrunner/oxitone)** — TypeScript で作曲し、Rust 製のオーディオエンジンでリアルタイム再生、WAV への書き出し、MIDI 出力ができます。
-
-### Web・セルフホスト
-
-- **[svedocs](https://github.com/backrunner/svedocs)** `開発中` — エッジ環境にデプロイできる SvelteKit ベースのドキュメントフレームワーク。コンテンツ管理、ナビゲーション、検索、Ask AI を備えています。
 - **[Blua](https://github.com/backrunner/blua)** — 自分のサーバーで運用できるコメントシステム。各サイトにウィジェットを埋め込み、複数のサイトのコメントを一つの管理画面で確認・審査できます。
 - **[AlphaPing](https://github.com/backrunner/alphaping)** — 軽量な Rust 製エージェントでサーバーを監視し、稼働状況を Cloudflare 上のステータスページで公開できます。
+- **[MemStation](https://github.com/backrunner/memstation)** — 長期記憶を備えたセルフホスト型の AI ゲートウェイ。会話をまたいで保持される記憶を管理画面で確認・修正できます。
+- **[GlidePod](https://github.com/backrunner/glidepod)** `実験的プレビュー` — Apple シリコン搭載の Mac で Android アプリを個別のウィンドウで実行できます（ランタイムは別途必要）。
 
 ## 普段の開発
 
